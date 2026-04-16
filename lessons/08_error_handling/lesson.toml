@@ -1,0 +1,11 @@
+[lesson]
+name = "Error Handling in Rust"
+difficulty = "intermediate"
+topics = ["panic", "Result", "Option", "? operator", "unwrap", "expect", "custom errors"]
+prerequisites = ["01_hello_world"]
+hints = [
+    "For parse_number(), use str::parse::<i32>() which returns a Result. Map the error to a String with .map_err(|e| e.to_string()) or build your own message.",
+    "For divide(), check if b is zero first. Compare floats to zero with b == 0.0.",
+    "For find_element(), iterate with .iter().enumerate() and return Some(index) when found, None otherwise.",
+    "For safe_average(), check if the slice is empty first, then sum and divide. Use .iter().sum::<f64>() for summing.",
+]

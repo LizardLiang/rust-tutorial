@@ -1,0 +1,11 @@
+[lesson]
+name = "Control Flow"
+difficulty = "beginner"
+topics = ["if-else", "if-let", "loop", "while", "for", "match", "ranges"]
+prerequisites = ["03_basic_types"]
+hints = [
+    "For fizzbuzz, check divisibility by 15 first (both 3 and 5), then by 3, then by 5, otherwise return the number as a string.",
+    "For sum_range, use a for loop with the ..= range operator for inclusive ranges.",
+    "For count_vowels, iterate over chars and check if each is a vowel. Don't forget both uppercase and lowercase!",
+    "The Collatz sequence: if n is even, divide by 2; if n is odd, multiply by 3 and add 1. Count steps until n reaches 1.",
+]

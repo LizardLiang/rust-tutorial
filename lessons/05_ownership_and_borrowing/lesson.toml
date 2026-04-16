@@ -1,0 +1,11 @@
+[lesson]
+name = "Ownership and Borrowing"
+difficulty = "beginner"
+topics = ["ownership", "move semantics", "borrowing", "references", "slices", "lifetimes"]
+prerequisites = ["01_hello_world"]
+hints = [
+    "For first_word(), iterate through bytes to find the first space. Use &s[..index] to return a slice.",
+    "For longest(), compare the .len() of each slice and return the longer one. The lifetime 'a ties the return to both inputs.",
+    "For push_to_vec(), you receive a &mut Vec<i32> — just call .push() on it.",
+    "For sum_slice(), use .iter().sum() or a for loop over the slice.",
+]

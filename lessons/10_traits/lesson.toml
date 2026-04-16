@@ -1,0 +1,11 @@
+[lesson]
+name = "Traits in Rust"
+difficulty = "intermediate"
+topics = ["traits", "impl", "default methods", "trait bounds", "derive", "dyn"]
+prerequisites = ["01_hello_world"]
+hints = [
+    "For the Summary trait, define it with a single method: fn summarize(&self) -> String.",
+    "For Article, implement Summary so summarize() returns format!(\"{} by {}\", self.title, self.author).",
+    "For Tweet, implement Summary so summarize() returns format!(\"@{}: {}\", self.username, self.content).",
+    "For largest_area(), iterate over the slice of trait objects, compute each area, and track the maximum. Return 0.0 for an empty slice.",
+]

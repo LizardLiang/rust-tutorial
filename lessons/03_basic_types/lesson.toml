@@ -1,0 +1,11 @@
+[lesson]
+name = "Basic Types"
+difficulty = "beginner"
+topics = ["integers", "floats", "bool", "char", "tuples", "arrays"]
+prerequisites = ["02_variables_and_mutability"]
+hints = [
+    "To destructure a tuple, use `let (a, b, c) = t;` or access fields with t.0, t.1, t.2.",
+    "Arrays in Rust have a fixed size. Use indexing with arr[i] to access elements, and iterate with a for loop or iter().",
+    "The formula for Celsius to Fahrenheit is: F = C * 9.0 / 5.0 + 32.0. Make sure to use floating-point arithmetic.",
+    "For first_and_last, remember array indexing starts at 0 and you can use arr.len() - 1 for the last index.",
+]

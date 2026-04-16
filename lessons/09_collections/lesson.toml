@@ -1,0 +1,11 @@
+[lesson]
+name = "Collections in Rust"
+difficulty = "intermediate"
+topics = ["Vec", "String", "HashMap", "iterators", "entry API"]
+prerequisites = ["01_hello_world"]
+hints = [
+    "For word_count(), split the text with .split_whitespace(), convert each word to lowercase with .to_lowercase(), and use a HashMap to count occurrences.",
+    "For unique_elements(), use a HashSet or Vec to track seen elements and preserve insertion order.",
+    "For most_frequent(), build a frequency map first, then find the key with the highest value.",
+    "For merge_vecs(), use two indices (one for each sorted slice) and compare elements to build the merged result, similar to merge sort's merge step.",
+]

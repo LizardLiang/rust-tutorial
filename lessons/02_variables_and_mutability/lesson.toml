@@ -1,0 +1,10 @@
+[lesson]
+name = "Variables and Mutability"
+difficulty = "beginner"
+topics = ["variables", "mutability", "constants", "shadowing", "type-inference"]
+prerequisites = ["01_hello_world"]
+hints = [
+    "Shadowing lets you reuse a variable name with `let`. Each `let` creates a new variable that 'shadows' the previous one.",
+    "Use `mut` to make a variable mutable. Without it, variables are immutable by default in Rust.",
+    "Constants are declared with `const` and must have a type annotation. They are always immutable.",
+]

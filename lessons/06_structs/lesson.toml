@@ -1,0 +1,12 @@
+[lesson]
+name = "Structs"
+difficulty = "beginner"
+topics = ["structs", "impl blocks", "methods", "associated functions", "tuple structs", "Debug trait"]
+prerequisites = ["01_hello_world", "05_ownership_and_borrowing"]
+hints = [
+    "Rectangle::new() is an associated function (no &self). Just return Rectangle { width, height }.",
+    "area() is width * height. perimeter() is 2.0 * (width + height).",
+    "is_square() should check if width and height are equal. For f64, use (self.width - self.height).abs() < f64::EPSILON.",
+    "can_hold() returns true if self.width > other.width AND self.height > other.height.",
+    "scale() takes &mut self — multiply both width and height by the factor.",
+]

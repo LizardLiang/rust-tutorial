@@ -1,0 +1,10 @@
+[lesson]
+name = "Lifetimes - Ensuring References Are Valid"
+difficulty = "intermediate"
+topics = ["lifetime_annotations", "lifetime_elision", "struct_lifetimes", "static_lifetime"]
+prerequisites = ["05_ownership_and_borrowing", "11_generics"]
+hints = [
+    "For longest_with_announcement(), print the announcement with println!, then compare x.len() and y.len() to decide which to return.",
+    "ImportantExcerpt holds a &str with a lifetime. The level() method uses lifetime elision - you don't need explicit annotations.",
+    "For first_sentence(), use .find('.') to locate the first period. If found, return &text[..pos], otherwise return the whole string.",
+]

@@ -1,0 +1,12 @@
+[lesson]
+name = "Enums and Pattern Matching"
+difficulty = "beginner"
+topics = ["enums", "pattern matching", "match", "if let", "Option"]
+prerequisites = ["01_hello_world", "05_ownership_and_borrowing"]
+hints = [
+    "Define Coin with four unit variants: Penny, Nickel, Dime, Quarter. Use match to return 1, 5, 10, or 25.",
+    "For total_value(), iterate over the slice and sum the result of calling coin_value() on each coin.",
+    "Shape variants hold data: Circle(f64), Rectangle(f64, f64), Triangle(f64, f64, f64). Use match to destructure.",
+    "For Triangle area, use Heron's formula: s = (a+b+c)/2, area = sqrt(s*(s-a)*(s-b)*(s-c)).",
+    "find_largest() should return None for an empty slice, or Some(max) otherwise. Consider using .iter().max().",
+]

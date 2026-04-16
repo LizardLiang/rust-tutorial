@@ -1,0 +1,10 @@
+[lesson]
+name = "Hello World - Your First Rust Program"
+difficulty = "beginner"
+topics = ["basics", "functions", "println", "types"]
+prerequisites = []
+hints = [
+    "The greet function should return a String. Use format!() or .to_string() to create one.",
+    "For add(), Rust infers return types but you need to return an i32. The last expression without a semicolon is the return value.",
+    "For is_even(), use the modulo operator (%). A number is even if n % 2 == 0.",
+]

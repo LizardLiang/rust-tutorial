@@ -1,0 +1,10 @@
+[lesson]
+name = "Generics - Writing Flexible, Reusable Code"
+difficulty = "intermediate"
+topics = ["generic_functions", "generic_structs", "generic_enums", "trait_bounds", "where_clauses"]
+prerequisites = ["10_traits"]
+hints = [
+    "For largest(), you need T: PartialOrd so you can compare elements. Return None for empty slices.",
+    "Pair::cmp_display() requires T: PartialOrd + Display. Use if/else to compare self.x and self.y.",
+    "For filter_by(), use a where clause: where F: Fn(&T) -> bool. Collect references that satisfy the predicate.",
+]

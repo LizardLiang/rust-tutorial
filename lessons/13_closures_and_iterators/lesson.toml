@@ -1,0 +1,10 @@
+[lesson]
+name = "Closures and Iterators - Functional Programming in Rust"
+difficulty = "intermediate"
+topics = ["closure_syntax", "Fn_FnMut_FnOnce", "iterator_trait", "iterator_adaptors", "collect", "map_filter_fold"]
+prerequisites = ["10_traits", "11_generics"]
+hints = [
+    "For apply_twice(), just call f(f(x)) - apply f to x, then apply f to the result.",
+    "For sum_of_squares(), chain .iter().map(|x| x * x).sum() on the slice.",
+    "For running_total(), you can use fold to build up a Vec, pushing the running sum at each step.",
+]
